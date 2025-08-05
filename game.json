@@ -1,0 +1,11 @@
+
+{
+  "project": {
+    "name": "Myrazel RPG",
+    "description": "A Zelda-style chibi RPG inspired by NexusTK, created with GDevelop.",
+    "author": "akira91412",
+    "version": "1.0.0"
+  },
+  "scenes": [],
+  "resources": []
+}
